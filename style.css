@@ -1,0 +1,142 @@
+/* Reset */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+/* Body */
+body{
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, #f6d365, #fda085, #ff9a9e, #a18cd1);
+  color:#111;
+}
+
+/* Navbar */
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 50px;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  color:white;
+  box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+nav .logo{
+  font-size:26px;
+  font-weight:bold;
+}
+
+nav ul{
+  list-style:none;
+  display:flex;
+  gap:25px;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#facc15;
+}
+
+/* Hero */
+.hero{
+  text-align:center;
+  padding:100px 20px;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3, #ffb347, #ffcc33);
+  color:white;
+  border-radius:0 0 50px 50px;
+}
+
+.hero h1{
+  font-size:50px;
+  margin-bottom:20px;
+}
+
+.hero p{
+  font-size:22px;
+  margin-bottom:30px;
+}
+
+.hero button{
+  padding:15px 35px;
+  font-size:18px;
+  background: linear-gradient(90deg, #22c55e, #16a34a, #4ade80);
+  border:none;
+  border-radius:10px;
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+  box-shadow:0 6px 15px rgba(0,0,0,0.3);
+}
+
+.hero button:hover{
+  transform: scale(1.1);
+}
+
+/* Services */
+.services{
+  text-align:center;
+  padding:80px 20px;
+  background: linear-gradient(90deg, #f093fb, #f5576c, #4facfe, #00f2fe);
+}
+
+.services h2{
+  font-size:40px;
+  margin-bottom:50px;
+  color:white;
+}
+
+.service-box{
+  display:inline-block;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb);
+  color:white;
+  padding:30px;
+  margin:15px;
+  width:220px;
+  border-radius:15px;
+  font-size:20px;
+  font-weight:bold;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+  transition:0.4s;
+  cursor:pointer;
+}
+
+.service-box:hover{
+  transform: translateY(-15px) scale(1.05);
+  box-shadow:0 15px 30px rgba(0,0,0,0.5);
+}
+
+/* About */
+.about{
+  text-align:center;
+  padding:80px 20px;
+  background: linear-gradient(120deg, #89f7fe, #66a6ff, #ff9a9e, #fecfef);
+  color:#111;
+}
+
+.about h2{
+  font-size:38px;
+  margin-bottom:25px;
+}
+
+.about p{
+  font-size:18px;
+  max-width:700px;
+  margin:0 auto;
+}
+
+/* Footer */
+footer{
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  color:white;
+  text-align:center;
+  padding:20px;
+  font-weight:bold;
+}
